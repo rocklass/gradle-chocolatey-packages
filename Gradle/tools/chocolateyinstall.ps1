@@ -1,6 +1,6 @@
 $packageName = 'gradle'
-$version = '9.9.1'
-$checksum = 'f20c816177c0ff192881874852260771b462903aef3e794b0dac4759d1fda284'
+$version = '9.9.3'
+$checksum = '5b28389b6ce6c651f4b04d7d190462e436afca9282d16c2c646ca416fd9e2747'
 $url = "https://services.gradle.org/distributions/gradle-$version-all.zip"
 $installDir = Split-Path -parent $MyInvocation.MyCommand.Definition
 
