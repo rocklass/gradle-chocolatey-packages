@@ -1,5 +1,5 @@
 $packageName = 'gradle'
-$version = '9.9.3'
+$version = '9.9.4'
 
 $installDir = Split-Path -parent $MyInvocation.MyCommand.Definition
 
